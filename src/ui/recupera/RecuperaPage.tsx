@@ -129,7 +129,9 @@ export const RecuperaPage = () => {
             {/* Stats bar */}
             <div className="grid grid-cols-3 gap-4 bg-white rounded-2xl shadow-lg p-6 max-w-2xl mx-auto">
               <div className="text-center">
-                <div className="text-2xl md:text-3xl font-extrabold text-brand-primary mb-1">Chile y Perú</div>
+                <div className="text-2xl md:text-3xl font-extrabold text-brand-primary mb-1">
+                  Chile y Perú
+                </div>
                 <div className="text-text-secondary text-xs md:text-sm font-medium leading-tight">
                   Países donde operamos
                 </div>
