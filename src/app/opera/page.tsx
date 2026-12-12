@@ -38,7 +38,12 @@ const SCHEMA = {
           url: 'https://www.somossena.com/opera',
           price: '50',
           priceCurrency: 'USD',
-          priceSpecification: { '@type': 'UnitPriceSpecification', price: '50', priceCurrency: 'USD', unitCode: 'MON' },
+          priceSpecification: {
+            '@type': 'UnitPriceSpecification',
+            price: '50',
+            priceCurrency: 'USD',
+            unitCode: 'MON',
+          },
         },
         {
           '@type': 'Offer',
@@ -46,7 +51,12 @@ const SCHEMA = {
           url: 'https://www.somossena.com/opera',
           price: '300',
           priceCurrency: 'USD',
-          priceSpecification: { '@type': 'UnitPriceSpecification', price: '300', priceCurrency: 'USD', unitCode: 'MON' },
+          priceSpecification: {
+            '@type': 'UnitPriceSpecification',
+            price: '300',
+            priceCurrency: 'USD',
+            unitCode: 'MON',
+          },
         },
       ],
       provider: {
