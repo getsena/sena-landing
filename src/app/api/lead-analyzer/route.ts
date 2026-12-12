@@ -6,14 +6,7 @@ import { notifyLead, notifyLeadInBackground, type NotifyLeadInput } from '@/lib/
 import { isSmokeTest } from '@/lib/lead/smoke'
 import { allowUnverified, clientIp, turnstileTokenFrom, verifyTurnstile } from '@/lib/lead/turnstile'
 import { readJsonBody, validateAnalyzerLead, type AnalyzerLeadPayload } from '@/lib/lead/validate'
-import {
-  OWNER_FRANCISCO,
-  PRODUCT_LIST_ID,
-  addToList,
-  createDeal,
-  getToken,
-  upsertContact,
-} from '@/lib/lead/hubspot'
+import { PRODUCT_LIST_ID, addToList, createDeal, getToken, ownerFor, upsertContact } from '@/lib/lead/hubspot'
 
 const INTERES_DEL_PRODUCTO = 'Cuentas por Cobrar'
 
@@ -77,7 +70,7 @@ function buildContactProperties(body: AnalyzerLeadPayload): Record<string, strin
     firstname: body.nombre,
     email: body.email,
     company: body.empresa,
-    hubspot_owner_id: OWNER_FRANCISCO,
+    hubspot_owner_id: ownerFor(clasificacion.fuente),
     interes_del_producto: INTERES_DEL_PRODUCTO,
     tipo_de_origen: 'Form landing',
     etapa_del_lead: 'Interesado',
@@ -186,7 +179,8 @@ export async function POST(req: NextRequest) {
           dealname: `Plataforma — ${body.empresa}`,
           description: `Lead Analizador de Cartera. Total: ${fmtCLP(body.cartera_total_riesgo_clp)}. Recuperable: ${fmtCLP(body.cartera_recuperable_clp)}. Industria: ${body.industria}.`,
         },
-        !isNew
+        !isNew,
+        ownerFor(clasificar(body).fuente)
       ),
       addToList(token, contactId, PRODUCT_LIST_ID.Plataforma),
     ])
