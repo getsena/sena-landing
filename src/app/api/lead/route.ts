@@ -8,7 +8,7 @@ import { isSmokeTest } from '@/lib/lead/smoke'
 import { allowUnverified, clientIp, turnstileTokenFrom, verifyTurnstile } from '@/lib/lead/turnstile'
 import { readJsonBody, validateLead, type LeadPayload } from '@/lib/lead/validate'
 import {
-  OWNER_FRANCISCO,
+  OWNER_LORETO,
   PRODUCT_LIST_ID,
   addToList,
   createDeal,
@@ -112,7 +112,7 @@ function buildContactProperties(body: LeadPayload): Record<string, string> {
     email: body.email,
     phone: body.telefono,
     company: body.empresa,
-    hubspot_owner_id: OWNER_FRANCISCO,
+    hubspot_owner_id: OWNER_LORETO,
     interes_del_producto: INTERES_DEL_PRODUCTO,
     tipo_de_origen: 'Form landing',
     etapa_del_lead: 'Interesado',
