@@ -31,7 +31,30 @@ const SCHEMA = {
         'Servicio integral de cobranza B2B que combina tecnología, agentes de IA y especialistas humanos.',
       url: 'https://www.somossena.com/opera',
       areaServed: 'LATAM',
-      provider: { '@type': 'Organization', name: 'Sena', url: 'https://www.somossena.com' },
+      offers: [
+        {
+          '@type': 'Offer',
+          name: 'Carteras de menos de 10 clientes activos',
+          url: 'https://www.somossena.com/opera',
+          price: '50',
+          priceCurrency: 'USD',
+          priceSpecification: { '@type': 'UnitPriceSpecification', price: '50', priceCurrency: 'USD', unitCode: 'MON' },
+        },
+        {
+          '@type': 'Offer',
+          name: 'Carteras de más de 50 clientes activos',
+          url: 'https://www.somossena.com/opera',
+          price: '300',
+          priceCurrency: 'USD',
+          priceSpecification: { '@type': 'UnitPriceSpecification', price: '300', priceCurrency: 'USD', unitCode: 'MON' },
+        },
+      ],
+      provider: {
+        '@type': 'Organization',
+        name: 'Sena',
+        url: 'https://www.somossena.com',
+        sameAs: ['https://www.linkedin.com/company/sena-latam/'],
+      },
     },
     {
       '@type': 'FAQPage',
