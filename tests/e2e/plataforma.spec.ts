@@ -27,7 +27,7 @@ test('/plataforma/gracias muestra confirmación y embed de HubSpot meetings', as
   const meetingsContainer = page.locator('.meetings-iframe-container')
   await expect(meetingsContainer).toBeAttached()
   const dataSrc = await meetingsContainer.getAttribute('data-src')
-  expect(dataSrc).toContain('meetings.hubspot.com/francisco502')
+  expect(dataSrc).toContain('meetings.hubspot.com/loreto-velasco')
 
   await expect(page.getByRole('link', { name: /abrir calendario/i })).toBeVisible()
 })

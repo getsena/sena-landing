@@ -6,7 +6,7 @@ import { useRouter } from 'next/navigation'
 export const MaquinariasCTA = () => {
   const router = useRouter()
   const onRedirectHubspot = () => {
-    window.open('https://meetings.hubspot.com/francisco502', '_blank')
+    window.open('https://meetings.hubspot.com/loreto-velasco', '_blank')
   }
 
   const trustElements = [

@@ -220,7 +220,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Agenda una demo y lo revisamos juntos.',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
         ],
       },
@@ -339,7 +339,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Cuéntanos qué está pasando en tu cartera.',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
         ],
       },
@@ -435,7 +435,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Conversemos sobre tu cartera.',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
         ],
       },
@@ -553,7 +553,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: '¿Quieres ver cómo funciona Sena en tu operación? Agenda una demo aquí.',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
         ],
       },
@@ -885,7 +885,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Agenda una demo y ve cómo Sena puede ordenar tu cobranza.',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
         ],
       },
@@ -1098,7 +1098,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Conversemos sobre tu cartera.',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
         ],
       },
@@ -1227,7 +1227,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Agenda una demo aquí.',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
         ],
       },
@@ -1450,7 +1450,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Conversemos sobre cómo profesionalizar tu cobranza.',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
         ],
       },
@@ -1643,7 +1643,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Solicita una evaluación gratuita de tu cartera.',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
         ],
       },
@@ -2272,7 +2272,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Prueba la calculadora ROI de Sena.',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
         ],
       },
@@ -2866,7 +2866,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Conoce Sena y transforma tu gestión financiera',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -3152,7 +3152,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Descubre cómo Sena puede ayudarte a transformar tu gestión',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -3408,7 +3408,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Descubre cómo Sena transforma la cobranza con KPIs en tiempo real',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -3971,7 +3971,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Descubre cómo Sena puede ayudarte a optimizar tu cobranza',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -4495,7 +4495,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Descubre Sena y su plataforma de cobranza',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -5064,7 +5064,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Conoce Sena, la plataforma de cobranza SaaS diseñada para pymes en crecimiento',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -5352,7 +5352,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Conoce Sena y su solución para la gestión de facturas vencidas',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -5949,7 +5949,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Conoce Sena y transforma tu cobranza en un proceso automatizado y estratégico',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -6051,7 +6051,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Agenda una demo aquí',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -6162,7 +6162,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'agenda una demo y cuéntanos qué está pasando en tu cartera',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -6391,7 +6391,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Agenda un demo con nuestro equipo comercial',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
@@ -6506,7 +6506,7 @@ export const blogPosts: BlogPost[] = [
           {
             type: 'link',
             text: 'Conversemos',
-            href: 'https://meetings.hubspot.com/francisco502',
+            href: 'https://meetings.hubspot.com/loreto-velasco',
           },
           {
             type: 'text',
