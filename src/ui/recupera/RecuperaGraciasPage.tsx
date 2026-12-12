@@ -74,14 +74,14 @@ export const RecuperaGraciasPage = () => {
             <div
               className="meetings-iframe-container w-full"
               style={{ minHeight: 620 }}
-              data-src="https://meetings.hubspot.com/francisco502?embed=true"
+              data-src="https://meetings.hubspot.com/loreto-velasco?embed=true"
             />
           </div>
 
           {/* Fallback link */}
           <div className="text-center mb-6">
             <Link
-              href="https://meetings.hubspot.com/francisco502"
+              href="https://meetings.hubspot.com/loreto-velasco"
               target="_blank"
               rel="noopener noreferrer"
               className="text-brand-primary text-sm font-semibold hover:underline"

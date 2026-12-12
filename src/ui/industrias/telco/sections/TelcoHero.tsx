@@ -4,7 +4,7 @@ import Button from '@/ui/shared/Button'
 
 export const TelcoHero = () => {
   const onRedirectHubspot = () => {
-    window.open('https://meetings.hubspot.com/francisco502', '_blank')
+    window.open('https://meetings.hubspot.com/loreto-velasco', '_blank')
   }
 
   return (
