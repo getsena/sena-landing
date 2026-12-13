@@ -41,7 +41,7 @@ export const MaquinariasSolution = () => {
     {
       title: 'Recupera',
       description:
-        'Para facturas complejas o clientes difíciles, nuestro equipo de especialistas interviene. 40+ años de experiencia en recuperación B2B de alto valor.',
+        'Para facturas complejas o clientes difíciles, nuestro equipo de especialistas interviene y negocia caso a caso.',
       icon: (
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path

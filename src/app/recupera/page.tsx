@@ -62,7 +62,7 @@ const SCHEMA = {
           name: '¿En qué países operan?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '15 países LATAM: Chile, Perú, Colombia, México, Argentina, Brasil, y más.',
+            text: 'Recupera opera en Chile y Perú.',
           },
         },
       ],
