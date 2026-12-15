@@ -12,6 +12,23 @@ export function ownerFor(fuente: string): string {
 
 export type Producto = 'Plataforma' | 'Recupera' | 'Opera'
 
+// Pipe Recupero (el que trabaja Loreto), etapa R01. Interesados. Los ids salen de HubSpot, no del nombre.
+export const PIPELINE_RECUPERO = '714482519'
+export const STAGE_RECUPERO_INTERESADOS = '1043058723'
+
+export type DealPlacement = { pipeline: string; dealstage: string }
+
+const PLACEMENT_ENTRADA: DealPlacement = { pipeline: 'default', dealstage: 'appointmentscheduled' }
+
+// Los leads de Recupera que llegan por Ads nacen directo en Pipe Recupero, donde Loreto trabaja:
+// así no hay que repartirlos a mano ni recrearlos. Todo lo demás entra por Inb Plataforma como hasta ahora.
+export function dealPlacementFor(fuente: string, producto: Producto): DealPlacement {
+  if (fuente === 'Ads' && producto === 'Recupera') {
+    return { pipeline: PIPELINE_RECUPERO, dealstage: STAGE_RECUPERO_INTERESADOS }
+  }
+  return PLACEMENT_ENTRADA
+}
+
 // ILS IDs (v3) de las listas "Leads <Producto>" en HubSpot — distintos de los IDs v1 de la UI.
 export const PRODUCT_LIST_ID: Record<Producto, string> = {
   Plataforma: '362',
@@ -225,8 +242,9 @@ export async function upsertContact(
   return { id: data.id, isNew: true }
 }
 
-// ¿El contacto ya tiene un negocio abierto con este nombre? Si la búsqueda falla se asume que no
-// (es preferible un negocio repetido a perder el seguimiento).
+// ¿El contacto ya tiene un negocio abierto con este nombre, en cualquier pipeline? Si la búsqueda falla se
+// asume que no (es preferible un negocio repetido a perder el seguimiento). Se usa hs_is_closed y no los ids
+// closedwon/closedlost: las etapas finales de Pipe Recupero (R10, R16...) tienen otros ids.
 async function hasOpenDeal(token: string, contactId: string, dealname: string): Promise<boolean> {
   try {
     const res = await fetch(`${HS_API}/crm/v3/objects/deals/search`, {
@@ -238,8 +256,7 @@ async function hasOpenDeal(token: string, contactId: string, dealname: string): 
             filters: [
               { propertyName: 'dealname', operator: 'EQ', value: dealname },
               { propertyName: 'associations.contact', operator: 'EQ', value: contactId },
-              { propertyName: 'dealstage', operator: 'NEQ', value: 'closedwon' },
-              { propertyName: 'dealstage', operator: 'NEQ', value: 'closedlost' },
+              { propertyName: 'hs_is_closed', operator: 'EQ', value: 'false' },
             ],
           },
         ],
@@ -259,7 +276,8 @@ export async function createDeal(
   contactId: string,
   deal: { dealname: string; description: string },
   dedupe = false,
-  ownerId = OWNER_FRANCISCO
+  ownerId = OWNER_FRANCISCO,
+  placement: DealPlacement = PLACEMENT_ENTRADA
 ): Promise<boolean> {
   // Devuelve true si creó un negocio nuevo y false si ya había uno abierto (reenvío del formulario).
   if (dedupe && (await hasOpenDeal(token, contactId, deal.dealname))) return false
@@ -270,8 +288,8 @@ export async function createDeal(
     body: JSON.stringify({
       properties: {
         dealname: deal.dealname,
-        dealstage: 'appointmentscheduled',
-        pipeline: 'default',
+        dealstage: placement.dealstage,
+        pipeline: placement.pipeline,
         hubspot_owner_id: ownerId,
         closedate: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
         description: deal.description,
