@@ -98,7 +98,7 @@ export const RecuperaPage = () => {
             </h1>
 
             <p className="text-text-secondary text-base md:text-xl leading-relaxed mb-8 max-w-2xl mx-auto">
-              Sin costo fijo, sin riesgo. Solo pagas un porcentaje sobre lo que efectivamente recuperamos.
+              Sin costo fijo. Solo pagas un porcentaje sobre lo que efectivamente recuperamos.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center mb-12">
