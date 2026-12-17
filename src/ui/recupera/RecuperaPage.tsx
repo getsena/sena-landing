@@ -238,7 +238,7 @@ export const RecuperaPage = () => {
           <div className="max-w-[1280px] mx-auto px-4">
             <div className="flex flex-col items-center gap-5">
               <div className="flex flex-wrap justify-center gap-5">
-                {['Sin costo inicial', 'Sin compromiso', 'Respuesta en 24h', 'Modelo 100% contingente'].map(
+                {['Sin costo inicial', 'Sin compromiso', 'Respuesta en 24h', 'Pagas solo si recuperamos'].map(
                   (item) => (
                     <div key={item} className="flex items-center gap-2 text-text-secondary text-sm">
                       <CheckCircle className="h-4 w-4 text-brand-primary shrink-0" />

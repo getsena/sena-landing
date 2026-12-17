@@ -119,7 +119,7 @@ export const RecuperaGraciasPage = () => {
               <span>·</span>
               <span>Sin compromiso</span>
               <span>·</span>
-              <span>Modelo contingente</span>
+              <span>Pagas solo si recuperamos</span>
             </div>
             <button
               onClick={() => router.push('/recupera')}
