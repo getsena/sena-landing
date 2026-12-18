@@ -98,7 +98,7 @@ export const RecuperaPage = () => {
             </h1>
 
             <p className="text-text-secondary text-base md:text-xl leading-relaxed mb-8 max-w-2xl mx-auto">
-              Sin costo fijo, sin riesgo. Solo pagas un porcentaje sobre lo que efectivamente recuperamos.
+              Sin costo fijo. Solo pagas un porcentaje sobre lo que efectivamente recuperamos.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center mb-12">
@@ -238,7 +238,7 @@ export const RecuperaPage = () => {
           <div className="max-w-[1280px] mx-auto px-4">
             <div className="flex flex-col items-center gap-5">
               <div className="flex flex-wrap justify-center gap-5">
-                {['Sin costo inicial', 'Sin compromiso', 'Respuesta en 24h', 'Modelo 100% contingente'].map(
+                {['Sin costo inicial', 'Sin compromiso', 'Respuesta en 24h', 'Pagas solo si recuperamos'].map(
                   (item) => (
                     <div key={item} className="flex items-center gap-2 text-text-secondary text-sm">
                       <CheckCircle className="h-4 w-4 text-brand-primary shrink-0" />
