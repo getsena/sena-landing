@@ -28,7 +28,7 @@ const SCHEMA = {
       '@type': 'Service',
       name: 'Sena Recupera',
       description:
-        'Servicio de cobranza B2B contingente en Chile y Perú: recuperación de cartera vencida sin costo fijo, 15% sobre lo recuperado. Incluye publicación en DICOM cuando corresponde.',
+        'Servicio de cobranza B2B en Chile y Perú: recuperamos tu cartera vencida, sin costo fijo y pagas solo si recuperamos (15% de lo recuperado). Incluye publicación en DICOM cuando corresponde.',
       url: 'https://www.somossena.com/recupera',
       areaServed: ['CL', 'PE'],
       provider: { '@type': 'Organization', name: 'Sena', url: 'https://www.somossena.com' },
@@ -47,7 +47,7 @@ const SCHEMA = {
         {
           '@type': 'Question',
           name: '¿Qué pasa si no recuperan nada?',
-          acceptedAnswer: { '@type': 'Answer', text: 'No pagas nada. Modelo 100% contingente.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'No pagas nada. Solo pagas si recuperamos tu dinero.' },
         },
         {
           '@type': 'Question',
@@ -62,7 +62,7 @@ const SCHEMA = {
           name: '¿En qué países operan?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '15 países LATAM: Chile, Perú, Colombia, México, Argentina, Brasil, y más.',
+            text: 'Recupera opera en Chile y Perú.',
           },
         },
       ],

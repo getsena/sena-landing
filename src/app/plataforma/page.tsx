@@ -33,7 +33,14 @@ const SCHEMA = {
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web',
       inLanguage: 'es-CL',
-      offers: { '@type': 'Offer', url: 'https://www.somossena.com/plataforma' },
+      offers: {
+        '@type': 'AggregateOffer',
+        url: 'https://www.somossena.com/plataforma',
+        priceCurrency: 'USD',
+        lowPrice: '39',
+        offerCount: 3,
+      },
+      sameAs: ['https://www.linkedin.com/company/sena-latam/'],
       publisher: { '@type': 'Organization', name: 'Sena', url: 'https://www.somossena.com' },
     },
     {
