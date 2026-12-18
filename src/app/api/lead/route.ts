@@ -7,7 +7,15 @@ import { notifyLead, notifyLeadInBackground, type NotifyLeadInput } from '@/lib/
 import { isSmokeTest } from '@/lib/lead/smoke'
 import { allowUnverified, clientIp, turnstileTokenFrom, verifyTurnstile } from '@/lib/lead/turnstile'
 import { readJsonBody, validateLead, type LeadPayload } from '@/lib/lead/validate'
-import { PRODUCT_LIST_ID, addToList, createDeal, getToken, ownerFor, upsertContact } from '@/lib/lead/hubspot'
+import {
+  PRODUCT_LIST_ID,
+  addToList,
+  createDeal,
+  dealPlacementFor,
+  getToken,
+  ownerFor,
+  upsertContact,
+} from '@/lib/lead/hubspot'
 
 const INTERES_DEL_PRODUCTO = 'Cuentas por Cobrar'
 
@@ -232,7 +240,8 @@ export async function POST(req: NextRequest) {
             : `Prioridad: ${prioridad} · Facturas: ${body.facturas_pendientes} · Cobrando: ${body.alguien_cobrando}`,
         },
         !isNew,
-        ownerFor(clasificar(body).fuente)
+        ownerFor(clasificar(body).fuente),
+        dealPlacementFor(clasificar(body).fuente, producto)
       ),
       addToList(token, contactId, PRODUCT_LIST_ID[producto]),
     ])
