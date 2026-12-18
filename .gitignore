@@ -48,3 +48,6 @@ test-results/
 .playwright-cache/
 package-lock.json
 .claude/launch.json
+
+# claude code (preferencias locales de cada dev)
+.claude/settings.local.json
