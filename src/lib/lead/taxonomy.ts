@@ -1,10 +1,10 @@
-// Datos de la taxonomía de atribución de leads (v1.2.0).
+// Datos de la taxonomía de atribución de leads (v1.3.0).
 // Fuente de verdad: getsena/sena-agents → marketing/taxonomia/atribucion-leads.json.
 // tests/e2e/attribution-classify.spec.ts compara este archivo con una copia de esa taxonomía
 // (tests/fixtures/atribucion-leads.taxonomia.json); si cambia la fuente, se copia el JSON y el
 // test indica qué ajustar aquí.
 
-export const TAXONOMY_VERSION = '1.2.0'
+export const TAXONOMY_VERSION = '1.3.0'
 
 export const FUENTES = ['Ads', 'Orgánico'] as const
 export const ORIGENES = ['Google', 'Meta', 'LinkedIn', 'Orgánico'] as const
@@ -15,6 +15,7 @@ export const ORIGEN_DETALLE_VALUES = [
   'google_search_recupera_retadora',
   'google_search_opera',
   'google_pmax_formularios',
+  'google_pmax_recupera',
   'google_sin_utm',
   'google_campana_desconocida',
   'meta_sin_detalle',
@@ -32,6 +33,7 @@ export const GOOGLE_ADS_CAMPAIGNS: Record<string, OrigenDetalle> = {
   '24438005648': 'google_search_recupera_retadora',
   '24170007327': 'google_search_opera',
   '23580674078': 'google_pmax_formularios',
+  '24639556920': 'google_pmax_recupera',
 }
 
 // Medios de pago reconocidos (ya normalizados).
