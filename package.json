@@ -23,6 +23,7 @@
     "blog:gate": "node scripts/blog-gate.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
     "@next/third-parties": "^16.2.2",
     "@svgr/webpack": "^8.1.0",
     "@tanstack/react-query": "^5.90.20",
