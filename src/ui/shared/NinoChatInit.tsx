@@ -2,19 +2,17 @@
 
 import Script from 'next/script'
 
-const NINO_API_KEY = process.env.NEXT_PUBLIC_NINO_API_KEY || ''
-
+// The widget is served from /public and talks only to /api/nino; no credentials reach the browser.
 export default function NinoChatInit() {
   return (
     <>
-      <Script src="https://flujopay.blob.core.windows.net/webchat/landing.js" strategy="lazyOnload" />
+      <Script src="/nino/landing.js" strategy="lazyOnload" />
       <Script id="nino-chat-init" strategy="lazyOnload">
         {`
           (function check() {
             if (typeof NinoChat !== 'undefined') {
               NinoChat.init({
-                apiKey: '${NINO_API_KEY}',
-                model: 'claude-haiku-4-5-20251001',
+                endpoint: '/api/nino',
                 agentName: 'Sena',
                 theme: 'light',
                 offsetBottom: 100,
